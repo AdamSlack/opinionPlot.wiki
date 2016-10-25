@@ -15,3 +15,5 @@ Average Opinion Plot graphs the average opinion of each entity, without the surr
 
 Opinion Cluster Plot uses K-Means clustering to find clusters that exist within the graph. For recruitment purposes, this can be used to clarify classification of CV's into 'Yes, No, Maybe' categories when deciding on those to interview.
 ![ClusteringPlotExample](https://github.com/Adsey666/opinionPlot/blob/master/examples/clusters.png)
+
+In reality this is probably just a scatter graph with groups.
