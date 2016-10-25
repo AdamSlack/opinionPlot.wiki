@@ -8,7 +8,10 @@ There are 3 areas of functionality in this script right now:
 - Opinion Cluster Plot
 
 The Opinion Plot plots the opinions of each entity and the average opinion. drawing a polygon connecting the opinions The polygon drawing is only rudimentary, opinions need to be given in clockwise order (i suspect) else it would probably screw up.
+![OpinionPlotExample](https://github.com/Adsey666/opinionPlot/blob/master/examples/opinions.png)
 
 Average Opinion Plot graphs the average opinion of each entity, without the surrounding opinion points. This is more for clarity than anything else.
+![AverageOpinionPlotExample](https://github.com/Adsey666/opinionPlot/blob/master/examples/average_opinions.png)
 
 Opinion Cluster Plot uses K-Means clustering to find clusters that exist within the graph. For recruitment purposes, this can be used to clarify classification of CV's into 'Yes, No, Maybe' categories when deciding on those to interview.
+![ClusteringPlotExample](https://github.com/Adsey666/opinionPlot/blob/master/examples/clusters.png)
